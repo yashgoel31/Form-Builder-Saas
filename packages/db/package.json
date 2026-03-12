@@ -1,0 +1,19 @@
+{
+  "name": "@form-builder/db",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "lint": "eslint \"src/**/*.ts*\""
+  },
+  "dependencies": {
+    "mongoose": "^8.2.3",
+    "@form-builder/schema": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.3",
+    "@types/mongoose": "^5.11.97"
+  }
+}
